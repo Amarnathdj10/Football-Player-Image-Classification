@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top left, #1c1c1c, #0f0f0f);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.card {
+    width: 450px;
+    padding: 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.subheading {
+    color: #bbbbbb;
+    margin-bottom: 30px;
+}
+
+.upload-section {
+    margin-bottom: 25px;
+}
+
+.upload-btn,
+.predict-btn {
+    padding: 10px 25px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 5px;
+    transition: 0.3s ease;
+}
+
+.upload-btn {
+    background: transparent;
+    border: 1px solid #f5c542;
+    color: #f5c542;
+}
+
+.upload-btn:hover {
+    background: #f5c542;
+    color: black;
+}
+
+.predict-btn {
+    background: #f5c542;
+    color: black;
+}
+
+.predict-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #f5c542;
+}
+
+.preview-container {
+    margin-top: 20px;
+}
+
+#preview {
+    max-width: 220px;
+    border-radius: 12px;
+    display: none;
+    margin-top: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.result-box {
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #f5c542;
+    min-height: 30px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.drop-zone {
+    border: 2px dashed #f5c542;
+    border-radius: 15px;
+    padding: 40px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: rgba(255,255,255,0.03);
+}
+
+.drop-zone:hover {
+    background: rgba(245,197,66,0.08);
+}
+
+.drop-zone.dragover {
+    background: rgba(245,197,66,0.15);
+    box-shadow: 0 0 20px #f5c542;
+}
+
+.drop-zone p {
+    margin: 0;
+    font-weight: bold;
+    color: #f5c542;
+}
+
+.drop-zone span {
+    font-size: 13px;
+    color: #bbb;
+}
